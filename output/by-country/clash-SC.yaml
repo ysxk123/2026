@@ -40,6 +40,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
+- name: 🇸🇨 SC 05 - xiaohe
+  type: vless
+  server: 198.202.211.1
+  port: 2096
+  uuid: da252e28-741d-41d5-b6c6-c0a515962173
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: zyx4stgz71g3etl.zuga36jzvs.workers.dev
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoidUJSNEdPeWpZQWwwcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: zyx4stgz71g3etl.zuga36jzvs.workers.dev
+- name: 🇸🇨 SC 06 - xiaohe
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 07 - xiaohe
+  type: vless
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +86,9 @@ proxy-groups:
   - 🇸🇨 SC 02 - xiaohe
   - 🇸🇨 SC 03 - xiaohe
   - 🇸🇨 SC 04 - xiaohe
+  - 🇸🇨 SC 05 - xiaohe
+  - 🇸🇨 SC 06 - xiaohe
+  - 🇸🇨 SC 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +98,8 @@ proxy-groups:
   - 🇸🇨 SC 02 - xiaohe
   - 🇸🇨 SC 03 - xiaohe
   - 🇸🇨 SC 04 - xiaohe
+  - 🇸🇨 SC 05 - xiaohe
+  - 🇸🇨 SC 06 - xiaohe
+  - 🇸🇨 SC 07 - xiaohe
 rules:
 - MATCH,PROXIES
