@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   type: vmess
   server: 136.176.200.17
   port: 1270
@@ -14,8 +21,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -26,13 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
   type: vmess
   server: 136.176.200.6
@@ -45,15 +45,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
   type: vmess
   server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
+  type: vmess
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -64,8 +68,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -75,17 +79,6 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaohe
   type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 09 - xiaohe
-  type: vmess
   server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -94,11 +87,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 10 - xiaohe
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - xiaohe
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -106,21 +99,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 10 - xiaohe
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - xiaohe
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - xiaohe
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -130,7 +130,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - xiaohe
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -141,8 +141,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - xiaohe
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -160,11 +160,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 16 - xiaohe
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -185,8 +185,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 18 - xiaohe
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -196,63 +196,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
   type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 21 - xiaohe
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 22 - xiaohe
-  type: vmess
   server: 136.176.200.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 23 - xiaohe
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 24 - xiaohe
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -284,11 +229,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 17 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 18 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 21 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 22 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 23 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 24 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -313,10 +253,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 17 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 18 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 19 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 20 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 21 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 22 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 23 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 24 - xiaohe
 rules:
 - MATCH,PROXIES
