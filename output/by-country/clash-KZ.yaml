@@ -5,19 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - xiaohe
-  type: vless
-  server: 38.107.234.57
-  port: 8443
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  type: vmess
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 3h-kazakhstan1.09vpn.com
+  servername: ''
   network: ws
   ws-opts:
-    path: /vless/
+    path: /7788/secret
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
